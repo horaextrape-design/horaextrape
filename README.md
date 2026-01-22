@@ -1,2 +1,2 @@
 # horaextrape
-HoraExtra Ponto de Encontro - Bar e Conveni
+HoraExtra Ponto de Encontro - Bar e Conveniência
